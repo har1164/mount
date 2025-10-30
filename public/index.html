@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post & Map App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Left: Posts -->
+    <div class="posts-section">
+      <h2>Posts</h2>
+      <div id="posts"></div>
+    </div>
+
+    <!-- Middle: Upload Form -->
+    <div class="upload-section">
+      <h2>Create Post</h2>
+      <form id="uploadForm" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <textarea name="description" placeholder="Write description..." required></textarea>
+        <input type="text" name="location" placeholder="Enter location..." required>
+        <button type="submit">Upload</button>
+      </form>
+    </div>
+
+    <!-- Right: Map -->
+    <div class="map-section">
+      <h2>Map</h2>
+      <div id="map"></div>
+    </div>
+
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
